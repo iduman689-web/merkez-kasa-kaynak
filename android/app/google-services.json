@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "861389195365",
+    "firebase_url": "https://merkez-isletme-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "merkez-isletme",
+    "storage_bucket": "merkez-isletme.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:861389195365:android:035ae8186893134f6e1e8c",
+        "android_client_info": {
+          "package_name": "com.example.merkez_kasa_mobil"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBh3A-Webw8dwjVzQdD3PQuN94QuwAsWks"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
